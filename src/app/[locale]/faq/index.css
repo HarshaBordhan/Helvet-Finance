@@ -1,0 +1,44 @@
+.faq-row-wrapper .faq-body .faq-row{
+  padding: 12px 0;
+  border-bottom: 1px solid #c7cccc;
+}
+ 
+/* .faq-title {} */
+
+.faq-row-wrapper .faq-body .faq-row .row-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  padding: 12px 0px;
+  line-height: 1.2;
+}
+
+/* .faq-row-wrapper .faq-body .faq-row .row-content {} */
+
+.faq-row-wrapper .faq-body .faq-row .row-content .row-content-text {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+} 
+
+.faq-row-wrapper .faq-body .faq-row .row-title .icon-wrapper {
+  padding: 12px 0;
+  position: relative !important;
+  top: 0 !important;
+  left: 0 !important;
+}
+
+/* .row-option{
+
+}
+   */
+/* .row-option label {
+  
+} */
+
+/* .row-option input {
+
+} */
+
+/* .row-option button {
+  
+} */

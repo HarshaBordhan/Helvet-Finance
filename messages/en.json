@@ -1,0 +1,218 @@
+{
+  "Index": {
+    "title": "Hello world!"
+  },
+
+  "Nav": {
+    "btn": { "btn1": "Apply Loan", "btn2": "My Account" }
+  },
+
+  "HS1": {
+    "title": "Impactful stories, Made effortlessly",
+    "description": "Helvet Finance is a modern way of applying for finance online, managing your application and staying in touch with your advisor. Simple, fast and efficient."
+  },
+
+  "HS2": {
+    "title": "Introducing Helvet Finance",
+    "subtitle": "Your personal loan partner",
+    "Cards": {
+      "card_CRIF": {
+        "title": "Request for CRIF extract"
+      },
+      "card_100K": {
+        "title": "Year 2023",
+        "description": "Total amount of credit"
+      },
+      "card_ZEK": {
+        "title": "Swiss Credit Register",
+        "description": " Request a personal extract"
+      },
+      "card_request": {
+        "title": "Amount request"
+      },
+      "card_poursuites": {
+        "title": "Request for CRIF extract"
+      },
+      "card_traffic": {
+        "title": "Traffic source"
+      },
+      "card_steps": {
+        "title": "Our steps"
+      }
+    }
+  },
+
+  "HS3": {
+    "description": {
+      "part1": "Your trusted partner for loans in",
+      "part2": "Switzerland.",
+      "part3": "We understand that financial needs vary from person to person. That's why we are committed to offer    secure, uncomplicated loans tailored to your specific needs. We put your financial well-being first and we're here to make your experience as easy as possible. Discover the convenience and reliability of our loans today."
+    }
+  },
+
+  "HS4": {
+    "title": "Flexible terms, competitive rates",
+    "subtitle": "Personal loans",
+    "description": "Discover the perfect personal loan tailored to your unique financial needs. Whether you're planning a dream vacation, covering education expenses, or managing unexpected bills, our personal loans provide the financial flexibility and support you require.",
+    "calculator": {
+      "amount": "Amount",
+      "duration": "Duration",
+      "monthly_pay": "Monthly pay",
+      "insurance": "Insurance Excluded (5,9%)",
+      "btn": "Apply Loan"
+    }
+  },
+
+  "HS6": {
+    "title": {
+      "part1": "Payment Protection Insurance.",
+      "part2": "When suddenly everything changes."
+    },
+    "description": "Live serenely, even in difficult timesAvoid situations that may arise by protecting yourself withpayment protection insurance. If you are no longer able to work as a result of illness or accident, or if you lose your job involuntarily lose your job, you could quickly find yourself quickly run out of money. After all, housing costs are among the highest fixed costs for most Swiss households. Swiss households. With payment protection insurance payment protection insurance to complement your with Helvet Finance, you can benefit from additional additional coverage. In the event of incapacity for work or unemployment, the insurance covers the ongoing monthly costs of your loan, enabling you to maintain your standard of living your standard of living even in difficult times.",
+    "btn": "Ask an Expert"
+  },
+
+  "HS7": {
+    "Items": {
+      "item1": "Total coverage, zero stress",
+      "item2": "Worry-free, peace of mind guaranteed",
+      "item3": "Financial peace of mind guaranteed"
+    },
+    "title": "A winning combination",
+    "description": "Concrete examples: payment protection insurance can be used in unexpected situations, such as a sudden layoff due to reorganization. Let's imagine that, after a period of seven months without employment, you find a new job. During this period, you continued to make your monthly credit payments, including an amortization of CHF 900 on a fixed-rate loan. The insurance reimburses you monthly, for a total of CHF 4,500.",
+    "btn": "Ask an Expert"
+  },
+
+  "HS8Al": {
+    "description": "Transform your shopping experience with Helvet Easy-Pay. Your trusted partner for simple, flexible and hassle-free purchasing!",
+    "Cards": {
+      "card1": {
+        "title": "Your gateway to hassle-free shopping!",
+        "description": "Discover the ultimate in convenience with Helvet Easy-Pay, the rent-to-own service that makes your purchases more accessible than ever! Opt for flexibility with cancelable leases from 12 to 60 months, giving you unrivalled freedom to meet your needs."
+      },
+      "card2": {
+        "title": "Why choose Helvet Easy-Pay?",
+        "description": {
+          "line1": "Flexible rental contracts from 12 to 60 months.",
+          "line2": "Flexible termination in as little as 3 months.",
+          "line3": "Forget the hassle of consumer credit regulations.",
+          "line4": "Free delivery and installation anywhere in Switzerland, for a complete service."
+        }
+      },
+      "card3": {
+        "title": "Make your dreams come true with Helvet Easy-Pay!",
+        "description": "Choose your products without worrying about financial constraints. - Enjoy a stress-free solution to make your purchases accessible."
+      },
+      "card4": {
+        "title": "Individual items - Tailor-made service!",
+        "description": "Do you have a special request? Select \"Special Items\" and share the details of your desired product. Our dedicated team will contact you shortly to offer you a customized solution."
+      }
+    }
+  },
+
+  "HS9": {
+    "title": "Apply in minutes, get funds fast",
+    "subtitle": "Simple application, quick approval",
+    "description": "Applying for a loan has never been easier. Our streamlined application process ensures a quick and hassle-free experience. Just a few simple steps, and you'll be on your way to securing the funds you need. Say goodbye to lengthy paperwork and hello to fast approval and funding.",
+    "btn": "Apply Now"
+  },
+
+  "HS10": {
+    "title": "Unique Benefits",
+    "subtitle": "Why Choose Us?",
+    "Cards": {
+      "card1": {
+        "title": "Collaborate together",
+        "description": "We work hand in hand with you to achieve your financial goals"
+      },
+      "card2": {
+        "title": "Unwavering focus",
+        "description": "Your needs remain our top priority throughout your financial journey.",
+        "upperText": {
+          "part1": "This year has been",
+          "part2": "massive",
+          "part3": "for us!"
+        }
+      },
+      "card3": {
+        "title": "Financial expression",
+        "description": "Customize your financial solutions to match your unique preferences and requirements."
+      }
+    }
+  },
+
+  "HS11": {
+    "title": "Access your account and documents",
+    "subtitle": "Manage your loan easily",
+    "description": "Designed to simplify your loan management. With secure access, you can track your loan progress, view important documents, and stay in control of your financial journey. Experience convenience and transparency like never before.",
+    "btn": "Download App"
+  },
+
+  "HS12": {
+    "heading": "Certifications that Reflect Our Commitment",
+    "subheading": "Our Financial Certifications",
+    "Cards": {
+      "card1": {
+        "title": "ISO 9001:2015 Certification",
+        "description": "Our ISO 9001:2015 certification signifies our commitment to delivering consistent, high-quality financial services. "
+      },
+      "card2": {
+        "title": "Cantonal Approval",
+        "description": "Nous sommes fière de vous informer que nous détenons l’autorisation fédéral d’exercer le courtage en crédit délivré par la police cantonale du commerce du Vaud."
+      },
+      "card3": {
+        "title": "Consumer Choice Award",
+        "description": "We've been honored with the Consumer Choice Award, a recognition of our exceptional customer service and commitment to meeting the financial needs of our clients."
+      }
+    }
+  },
+
+  "HS13": {
+    "title": "Ratings",
+    "heading": "What our customers say"
+  },
+
+  "Footer": {
+    "Company": {
+      "terms_conditions": "Terms of service",
+      "privacy_policy": "Privacy Policy",
+      "contact_us": "Contact us",
+      "carrier": "Carrier"
+    },
+    "Follow_us": "Follow us"
+  },
+
+  "Contact_Form": {
+    "label_one": {
+      "first_name": "First name",
+      "place_first": "Enter your first name",
+      "warning_first": "Please enter your first name"
+    },
+    "label_two": {
+      "last_name": "Last name",
+      "place_last": "Enter your last name",
+      "warning_last": "Please enter your last name"
+    },
+    "label_three": {
+      "email": "Email",
+      "place_email": "Enter your email",
+      "warning_email": "Please enter a correct email address"
+    },
+    "label_four": {
+      "phone": "Phone",
+      "place_phone": "Enter your phone",
+      "warning_phone": "Incorrect phone number"
+    },
+    "label_five": {
+      "message": "Message",
+      "place_msg": "Type your message...",
+      "warning_message": "Please type you message..."
+    },
+    "submit_btn": "Send message",
+    "success_msg": {
+      "title": "Thank you for reaching out!",
+      "description": "Your message has been successfully sent. We appreciate you contacting us. One of our customer service colleagues will get back to you within 24 hours.",
+      "close_btn": "Close"
+    }
+  }
+}

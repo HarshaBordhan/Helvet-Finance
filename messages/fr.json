@@ -1,0 +1,218 @@
+{
+  "Index": {
+    "title": "Bonjour le monde"
+  },
+
+  "Nav": {
+    "btn": { "btn1": "Demander un crédit", "btn2": "Mon compte" }
+  },
+
+  "HS1": {
+    "title": "Des histoires percutantes, réalisées sans effort",
+    "description": "Helvet Finance est un moyen moderne de faire une demande de financement en ligne, de gérer votre demande et de rester en contact avec votre conseiller. Simple, rapide et efficace."
+  },
+
+  "HS2": {
+    "title": "Helvet Finance en bref",
+    "subtitle": "Votre partenaire pour les prêts personnels",
+    "Cards": {
+      "card_CRIF": {
+        "title": "Demander un extrait CRIF"
+      },
+      "card_100K": {
+        "title": "Année 2023",
+        "description": "Montant total des crédits"
+      },
+      "card_ZEK": {
+        "title": "Registre ZEK/ IKO",
+        "description": "Demander un extrait personnel"
+      },
+      "card_request": {
+        "title": "Montant des demandes"
+      },
+      "card_poursuites": {
+        "title": "Demander un extrait de poursuite"
+      },
+      "card_traffic": {
+        "title": "Source de trafic"
+      },
+      "card_steps": {
+        "title": "Nos étapes"
+      }
+    }
+  },
+
+  "HS3": {
+    "description": {
+      "part1": "Votre partenaire de confiance pour les prêts en",
+      "part2": "SUISSE.",
+      "part3": "Nous comprenons que les besoins financiers varient d'une personne à l'autre. C'est pourquoi nous nous engageons à vous proposer des prêts sûrs, simples et adaptés à vos besoins spécifiques. Votre bien-être financier est notre priorité et nous sommes là pour rendre votre expérience aussi facile que possible. Découvrez dès aujourd'hui la commodité et la fiabilité de nos prêts."
+    }
+  },
+
+  "HS4": {
+    "title": "Conditions flexibles, taux compétitifs",
+    "subtitle": "Prêts personnels",
+    "description": "Découvrez le prêt personnel idéal, adapté à vos besoins financiers uniques. Que vous souhaitiez planifier des vacances de rêve, couvrir des frais d'études ou gérer des factures imprévues, nos prêts personnels vous offrent la flexibilité financière et le soutien dont vous avez besoin.",
+    "calculator": {
+      "amount": "Montant",
+      "duration": "Durée (Mois)",
+      "monthly_pay": "Mensualité",
+      "insurance": "Taux de calcul 5,9%",
+      "btn": "Demander un crédit"
+    }
+  },
+
+  "HS6": {
+    "title": {
+      "part1": "L'assurance protection des paiements.",
+      "part2": "Quand soudain tout change."
+    },
+    "description": "Vivez sereinement, même dans les moments difficiles. Évitez les situations qui peuvent survenir en vous protégeant avec une assurance protection des paiements. Si vous n'êtes plus en mesure de travailler à la suite d'une maladie ou d'un accident, ou si vous perdez votre emploi involontairement, vous pourriez rapidement vous retrouver à court d'argent. Après tout, les coûts du logement comptent parmi les coûts fixes les plus élevés pour la plupart des ménages suisses. Avec l'assurance protection des paiements qui complète votre assurance paiement auprès d'Helvet Finance, vous pouvez bénéficier de couvertures complémentaires supplémentaires. En cas d'incapacité de travail ou de chômage, l'assurance prend en charge les frais mensuels courants de votre prêt, vous permettant ainsi de maintenir votre niveau de vie même dans les moments difficiles.",
+    "btn": "Parler à un conseiller"
+  },
+
+  "HS7": {
+    "Items": {
+      "item1": "Couverture totale, zéro stress",
+      "item2": "Prévoyance simplifiée, tranquillité assurée",
+      "item3": "Sérénité financière garantie"
+    },
+    "title": "Une combinaison gagnante",
+    "description": "L'assurance de protection des paiements peut intervenir dans des situations inattendues, telles qu'un licenciement soudain dû à une réorganisation. Imaginons que, après une période de sept mois sans emploi, vous retrouvez un poste. Pendant cette période, vous avez continué à assurer les mensualités de votre crédit, y compris un amortissement de 900 CHF sur un prêt à taux fixe. L'assurance vous rembourse mensuellement les mensualités, totalisant ainsi 4500 CHF.",
+    "btn": "Parler à un conseiller"
+  },
+
+  "HS8Al": {
+    "description": "Transformez votre expérience d'achat avec Helvet Pay. Votre partenaire confiance pour des acquisitions simples, flexibles et sans soucis !",
+    "Cards": {
+      "card1": {
+        "title": "Helvet Pay - Votre Porte d'Accès à des Achats Sans Tracas!",
+        "description": "Découvrez le summum de la facilité avec Helvet Pay, le service de location avec option d'achat qui rend vos achats plus accessibles que jamais ! Optez pour la flexibilité avec des contrats de location résiliables de 12 à 60 mois, vous offrant une liberté inégalée pour répondre à vos besoins."
+      },
+      "card2": {
+        "title": "Pourquoi choisir Helvet Pay?",
+        "description": {
+          "line1": "Contrats de location flexibles de 12 à 60 mois.",
+          "line2": "Souplesse de résiliation en seulement 3 mois.",
+          "line3": "Oubliez les tracas liés aux dispositions légales du crédit de consommation.",
+          "line4": "Livraison et installation gratuites partout en Suisse, pour un service complet."
+        }
+      },
+      "card3": {
+        "title": "Faites de votre rêve une réalité avec Helvet Pay!",
+        "description": "Choisissez vos produits sans vous soucier des contraintes financières. Profitez d'une solution sans stress pour rendre vos achats accessibles."
+      },
+      "card4": {
+        "title": "Articles Particuliers - Un Service Sur-Mesure!",
+        "description": "Vous avez une demande spéciale ? Sélectionnez \"Articles Particuliers\" et partagez les détails du produit souhaité. Notre équipe dédiée vous contactera rapidement pour vous offrir une solution personnalisée."
+      }
+    }
+  },
+
+  "HS9": {
+    "title": "Demandez en quelques minutes, obtenez les fonds rapidement",
+    "subtitle": "Demande simple, approbation rapide",
+    "description": "Demander un prêt n'a jamais été aussi facile. Notre processus de demande simplifié garantit une expérience rapide et sans tracas. Il vous suffit de suivre quelques étapes simples et vous serez en mesure d'obtenir les fonds dont vous avez besoin. Dites adieu aux longues formalités administratives et bonjour à l'approbation et au financement rapides.",
+    "btn": "Demander maintenant"
+  },
+
+  "HS10": {
+    "title": "Des avantages uniques",
+    "subtitle": "Pourquoi nous choisir ?",
+    "Cards": {
+      "card1": {
+        "title": "Collaborer ensemble",
+        "description": "Nous travaillons main dans la main avec vous pour atteindre vos objectifs financiers"
+      },
+      "card2": {
+        "title": "Une attention sans faille",
+        "description": "Vos besoins restent notre priorité absolue tout au long de votre parcours financier.",
+        "upperText": {
+          "part1": "Cette année a",
+          "part2": "été très",
+          "part3": "importante pour nous !"
+        }
+      },
+      "card3": {
+        "title": "Expression financière",
+        "description": "Personnalisez vos solutions financières en fonction de vos préférences et de vos besoins."
+      }
+    }
+  },
+
+  "HS11": {
+    "title": "Accéder aux documents de votre compte",
+    "subtitle": "Gérez facilement votre prêt",
+    "description": "Conçu pour simplifier la gestion de vos prêts. Grâce à un accès sécurisé, vous pouvez suivre l'évolution de votre prêt, consulter des documents importants et garder le contrôle de votre parcours financier. Faites l'expérience de la commodité et de la transparence comme jamais auparavant.",
+    "btn": "Télécharger l'application"
+  },
+
+  "HS12": {
+    "heading": "Des certifications qui reflètent notre engagement",
+    "subheading": "Nos certifications financières",
+    "Cards": {
+      "card1": {
+        "title": "",
+        "description": "ISO 9001:2015 témoigne de notre engagement à fournir des services financiers cohérents et de grande qualité. (En cours)"
+      },
+      "card2": {
+        "title": "Autorisation Cantonale",
+        "description": "Nous sommes fière de vous informer que nous détenons l’autorisation fédéral d’exercer le courtage en crédit délivré par la police cantonale du commerce du Vaud."
+      },
+      "card3": {
+        "title": "Prix du choix des consommateurs",
+        "description": "Nous avons été récompensés par le Consumer Choice Award, en reconnaissance de notre service à la clientèle exceptionnel et de notre engagement à répondre aux besoins financiers de nos clients."
+      }
+    }
+  },
+
+  "HS13": {
+    "title": "Commentaires",
+    "heading": "Ce que disent nos clients"
+  },
+
+  "Footer": {
+    "Company": {
+      "terms_conditions": "Conditions générales",
+      "privacy_policy": "Politique de confidentialité",
+      "contact_us": "Contactez-nous",
+      "carrier": "Carrière"
+    },
+    "Follow_us": "Nous suivre"
+  },
+
+  "Contact_Form": {
+    "label_one": {
+      "first_name": "Prénom",
+      "place_first": "Entrez votre prénom",
+      "warning_first": "Entrez votre prénom s'il vous plait"
+    },
+    "label_two": {
+      "last_name": "Nom de famille",
+      "place_last": "Entrez votre nom de famille",
+      "warning_last": "Veuillez entrer votre nom de famille"
+    },
+    "label_three": {
+      "email": "E-mail",
+      "place_email": "Entrer votre Email",
+      "warning_email": "Veuillez saisir une adresse e-mail correcte"
+    },
+    "label_four": {
+      "phone": "Téléphone",
+      "place_phone": "Entrez votre téléphone",
+      "warning_phone": "Numéro de téléphone incorrect"
+    },
+    "label_five": {
+      "message": "Message",
+      "place_msg": "Tapez votre message...",
+      "warning_msg": "Veuillez saisir votre message..."
+    },
+    "submit_btn": "Envoyer le message",
+    "success_msg": {
+      "title": "Merci d'avoir tendu la main !",
+      "description": "Votre message a été envoyé avec succès. Nous apprécions que vous nous contactiez. Un de nos collègues du service client vous répondra dans les 24 heures.",
+      "close_btn": "Fermer"
+    }
+  }
+}
