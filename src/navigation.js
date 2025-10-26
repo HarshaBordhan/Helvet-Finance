@@ -4,7 +4,6 @@ export const locales = ["en", "fr"];
 export const localePrefix = "always"; // Default
 export const pathnames = {
   "/": "/",
-  "/news/[slug]": "/news/[slug]",
 };
 
 export const { Link, redirect, usePathname, useRouter, getPathname } =

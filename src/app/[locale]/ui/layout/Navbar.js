@@ -1,14 +1,8 @@
 "use client";
 
 import NavLink from "next/link";
-import {
-  Announce,
-  InstagramNav,
-  LinkedInNav,
-  NavLogoNew,
-} from "../icons/Logos";
+import { InstagramNav, LinkedInNav, NavLogoNew } from "../icons/Logos";
 import Button from "../button/Button";
-import { useEffect } from "react";
 import { useTranslations } from "next-intl";
 import { FacebookNav } from "../icons/Logos";
 
@@ -32,12 +26,12 @@ export default function Navbar() {
               {/* Team */}
             </NavLink>
 
-            <NavLink
+            {/* <NavLink
               className="px-4 py-2.5 flex flex-col justify-center items-center"
               href={{ pathname: "/fr/news" }}
             >
               News
-            </NavLink>
+            </NavLink> */}
 
             {/* <div className="flex gap-1 text-sm">
               <Link className="px-4 py-2.5" href="/" locale="en">
